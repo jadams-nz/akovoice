@@ -76,7 +76,7 @@ Copyright © 2026 Jonathan Adams
 
 ## AI assistance disclosure
 
-AI assistance in AkoVoice was limited to drafting and structuring this README, the methodology document, and the rubric schema using Claude (Anthropic), 2026.
+AI assistance in preparing this repository was limited to drafting and structuring this README, the methodology document, and the rubric schema using Claude (Anthropic), 2026.
 
 The conceptual design, the three-mode taxonomy, and all research and implementation decisions are the author's own. The three-mode framing draws on prior collaborative research on design thinking applied to AI in education (Adams, Cheyne & Burrell, 2024) and other work cited in METHODOLOGY.md.
 
