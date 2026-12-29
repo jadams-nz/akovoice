@@ -84,4 +84,4 @@ The conceptual design, the three-mode taxonomy, and all research and implementat
 
 If referencing this work in academic contexts:
 
-> Adams, J. (2026). AkoVoice: oral assessment in TVET (v0.2). https://github.com/jadams-nz/akovoice. CC BY 4.0.
+> Adams, J. (2026). *Designing AI-supported oral assessment in TVET*. EdArXiv. https://osf.io/2meud

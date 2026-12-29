@@ -84,7 +84,7 @@ New Zealand Government. (2020). *Algorithm charter for Aotearoa New Zealand*. St
 
 ## Citation
 
-> Adams, J. (2026). AkoVoice: oral assessment in TVET (v0.2). https://github.com/jadams-nz/akovoice. CC BY 4.0.
+> Adams, J. (2026). *Designing AI-supported oral assessment in TVET*. EdArXiv. https://osf.io/2meud
 
 ---
 
